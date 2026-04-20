@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Krinaa ❤️</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    text-align: center;
+    color: #fff;
+}
+.container {
+    padding: 50px 20px;
+}
+h1 {
+    font-size: 3em;
+}
+p {
+    font-size: 1.3em;
+    max-width: 700px;
+    margin: auto;
+}
+.heart {
+    font-size: 50px;
+    animation: beat 1s infinite;
+}
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+button {
+    margin-top: 30px;
+    padding: 12px 25px;
+    font-size: 1em;
+    border: none;
+    border-radius: 25px;
+    background: #fff;
+    color: #ff6f91;
+    cursor: pointer;
+}
+.hidden {
+    display: none;
+    margin-top: 20px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Happy 18th Birthday, Krinaa ❤️</h1>
+    <div class="heart">💖</div>
+
+    <p>
+        Krinaa, you are the most beautiful part of my life. Every moment with you feels like a dream I never want to wake up from. 
+        On your special day, I just want to remind you how much you mean to me.
+    </p>
+
+    <button onclick="showMessage()">Click for a Surprise 💌</button>
+
+    <p id="surprise" class="hidden">
+        I love you more than words can ever explain. You are my happiness, my peace, and my forever. 💖
+    </p>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("surprise").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
